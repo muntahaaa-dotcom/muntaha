@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — Clink. Handcrafted Glass Bangles</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Clink.</a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav-links">
+        <a href="collections.html">Collections</a>
+        <a href="cart.html" class="active">Cart (2)</a>
+        <a href="orders.html">Orders</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="login.html" class="logout-link">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <p class="eyebrow">YOUR JEWELRY BOX</p>
+    <h1>Shopping Cart</h1>
+    <p class="subtitle">Review your handcrafted bangle sets before proceeding to checkout.</p>
+  </section>
+
+  <main class="container">
+    <div class="panel-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Bangle Set</th>
+            <th>Size</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Subtotal</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Amethyst Dulhan Bridal Set</strong><br><small>24-piece royal purple & silver glass</small></td>
+            <td>2.6 (Medium)</td>
+            <td>Rs. 3,400</td>
+            <td><input type="number" class="qty-field" value="1" min="1"></td>
+            <td>Rs. 3,400</td>
+            <td><button type="button" class="btn-remove">Remove</button></td>
+          </tr>
+          <tr>
+            <td><strong>Lavender Mist Daily Dozen</strong><br><small>12-piece smooth lilac glass bangles</small></td>
+            <td>2.6 (Medium)</td>
+            <td>Rs. 850</td>
+            <td><input type="number" class="qty-field" value="2" min="1"></td>
+            <td>Rs. 1,700</td>
+            <td><button type="button" class="btn-remove">Remove</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="total-box">
+      <h3 style="font-family: 'Playfair Display', serif; margin-bottom: 1rem;">Cart Totals</h3>
+      <div class="summary-line">
+        <span>Subtotal</span>
+        <span>Rs. 5,100</span>
+      </div>
+      <div class="summary-line">
+        <span>Cushioned Safe Delivery</span>
+        <span>Rs. 250</span>
+      </div>
+      <div class="summary-line summary-grand">
+        <span>Total</span>
+        <span>Rs. 5,350</span>
+      </div>
+      <a href="checkout.html" class="btn-primary" style="width: 100%; margin-top: 1.25rem;">Proceed to Checkout</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-logo">Clink.</p>
+    <p class="footer-copy">&copy; 2026 Clink Glass Bangles. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+

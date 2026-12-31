@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Clink. Handcrafted Glass Bangles</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Clink.</a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav-links">
+        <a href="collections.html">Collections</a>
+        <a href="cart.html">Cart (2)</a>
+        <a href="orders.html">Orders</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="register.html">Register</a>
+        <a href="login.html" class="logout-link">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <p class="eyebrow">WELCOME BACK</p>
+    <h1>Member Login</h1>
+    <p class="subtitle">Sign in to access your saved sets and order history.</p>
+  </section>
+
+  <main class="container">
+    <div class="auth-card">
+      <h2>Sign In</h2>
+      <form action="collections.html">
+        <div class="form-group">
+          <label for="login-email">Email Address</label>
+          <input type="email" id="login-email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="login-pass">Password</label>
+          <input type="password" id="login-pass" placeholder="Enter your password" required>
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%;">Login</button>
+      </form>
+      <p class="auth-switch">New to Clink? <a href="register.html">Create an account</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-logo">Clink.</p>
+    <p class="footer-copy">&copy; 2026 Clink Glass Bangles. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

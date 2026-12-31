@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmation & History — Clink. Handcrafted Glass Bangles</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Clink.</a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </label>
+      <nav class="nav-links">
+        <a href="collections.html">Collections</a>
+        <a href="cart.html">Cart (0)</a>
+        <a href="orders.html" class="active">Orders</a>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="login.html" class="logout-link">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <p class="eyebrow">THANK YOU FOR YOUR ORDER</p>
+    <h1>Order Confirmation</h1>
+    <p class="subtitle">Your handcrafted glass bangles are being carefully packed in cushioned boxes.</p>
+  </section>
+
+  <main class="container">
+    <!-- Order Confirmation Message & Sample Details -->
+    <div class="confirm-card">
+      <h2 style="font-family: 'Playfair Display', serif; margin-bottom: 0.5rem;">Order #CLK-2084 Confirmed!</h2>
+      <p style="margin-bottom: 0.9rem; color: var(--text-muted);">Thank you for shopping with <strong>Clink.</strong> Your order has been received and is being prepared.</p>
+      <p><strong>Estimated Delivery:</strong> 2 – 4 Business Days &nbsp;|&nbsp; <strong>Payment:</strong> Cash on Delivery &nbsp;|&nbsp; <strong>Total:</strong> Rs. 5,350</p>
+    </div>
+
+    <!-- Static Order History Table -->
+    <h2 class="section-heading">Order History</h2>
+    <div class="panel-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Date</th>
+            <th>Bangle Sets Ordered</th>
+            <th>Total</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#CLK-2084</strong></td>
+            <td>Dec 31, 2026</td>
+            <td>Amethyst Dulhan Bridal Set (1), Lavender Mist Daily Dozen (2)</td>
+            <td>Rs. 5,350</td>
+            <td><span class="status-badge">Packing</span></td>
+          </tr>
+          <tr>
+            <td><strong>#CLK-1942</strong></td>
+            <td>Dec 18, 2026</td>
+            <td>Sapphire Dusk Velvet Stack (1)</td>
+            <td>Rs. 1,800</td>
+            <td><span class="status-badge">Delivered</span></td>
+          </tr>
+          <tr>
+            <td><strong>#CLK-1810</strong></td>
+            <td>Nov 29, 2026</td>
+            <td>Crimson Zari Choora Set (1), Mehndi Marigold Stack (1)</td>
+            <td>Rs. 5,300</td>
+            <td><span class="status-badge">Delivered</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-logo">Clink.</p>
+    <p class="footer-copy">&copy; 2026 Clink Glass Bangles. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
